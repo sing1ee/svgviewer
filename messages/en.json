@@ -503,5 +503,33 @@
     "ctaCollections": "Browse Free SVGs",
     "collectionsTitle": "Free SVG Collections",
     "featuresTitle": "Everything You Need for SVG"
+  },
+  "promo": {
+    "topbar": {
+      "badge": "AI NEW",
+      "text": "Turn PNG/JPG into clean, editable SVG with AI — Don't just trace pixels, rebuild real vectors.",
+      "cta": "Try AI SVG Converter"
+    },
+    "modal": {
+      "badge": "Recommended AI Tool",
+      "title": "Convert Any Image to Editable SVG with AI",
+      "subtitle": "Need to vectorize a PNG, JPG, or logo? Don't just trace pixels — AI rebuilds crisp, layered vector paths.",
+      "features": [
+        {
+          "title": "AI Vector Reconstruction",
+          "description": "Rebuilds clean shapes, colors, and layers for logos, illustrations, and diagrams — not messy traced blobs."
+        },
+        {
+          "title": "Free Quick Trace · No Subscriptions",
+          "description": "Trace locally for free right on your device, or use AI models on demand with zero monthly commitment."
+        },
+        {
+          "title": "Ready for Figma, Illustrator & Web",
+          "description": "Export infinitely scalable real SVG paths — copy clean code or download straight into your workflow."
+        }
+      ],
+      "cta": "Try AI SVG Converter Free",
+      "dismiss": "Maybe later"
+    }
   }
 }

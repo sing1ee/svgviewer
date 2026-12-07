@@ -503,5 +503,33 @@
     "ctaCollections": "無料 SVG を見る",
     "collectionsTitle": "無料 SVG コレクション",
     "featuresTitle": "SVG に必要なすべて"
+  },
+  "promo": {
+    "topbar": {
+      "badge": "AI おすすめ",
+      "text": "PNG/JPGをAIで編集可能なSVGに変換 — 単なるトレースではなく、綺麗なベクターパスを再構築",
+      "cta": "無料で試す"
+    },
+    "modal": {
+      "badge": "おすすめ AI ツール",
+      "title": "あらゆる画像をAIで編集可能なSVGに変換",
+      "subtitle": "PNG・JPG・ロゴを高精細なSVGにしたいですか？ピクセルをなぞるだけでなく、AIが綺麗なベクターを再構築します。",
+      "features": [
+        {
+          "title": "AI ベクター再構築",
+          "description": "ロゴ、イラスト、図解の形状・色・レイヤーをクリーンな編集可能SVGとして再構築します。"
+        },
+        {
+          "title": "無料クイックトレース・サブスク不要",
+          "description": "デバイス上で無料のローカル変換が可能。複雑な画像もサブスクなしでAIモデルを都度利用できます。"
+        },
+        {
+          "title": "Figma・Illustrator・Webに即対応",
+          "description": "拡大しても劣化しない本物のSVGパスを出力。コードコピーやダウンロードですぐに使えます。"
+        }
+      ],
+      "cta": "AI SVG Converter を無料で試す",
+      "dismiss": "あとで"
+    }
   }
 }

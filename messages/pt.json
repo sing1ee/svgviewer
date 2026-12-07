@@ -503,5 +503,33 @@
     "ctaCollections": "Explorar SVGs grátis",
     "collectionsTitle": "Coleções de SVG grátis",
     "featuresTitle": "Tudo que você precisa para SVG"
+  },
+  "promo": {
+    "topbar": {
+      "badge": "IA NOVO",
+      "text": "Converta PNG/JPG em SVG editável com IA — Reconstrua vetores limpos em vez de apenas traçar pixels.",
+      "cta": "Testar grátis"
+    },
+    "modal": {
+      "badge": "Ferramenta IA recomendada",
+      "title": "Converta qualquer imagem em SVG editável com IA",
+      "subtitle": "Precisa vetorizar um PNG, JPG ou logo? A IA reconstrói formas, cores e camadas limpas em segundos.",
+      "features": [
+        {
+          "title": "Reconstrução vetorial com IA",
+          "description": "Recria caminhos limpos e editáveis para logos, ilustrações e diagramas."
+        },
+        {
+          "title": "Traçado local grátis · Sem assinaturas",
+          "description": "Vetorização local gratuita no seu dispositivo e modelos de IA sob demanda sem mensalidade."
+        },
+        {
+          "title": "Pronto para Figma, Illustrator e Web",
+          "description": "Vetores infinitamente escaláveis: copie o código SVG ou baixe direto para seu projeto."
+        }
+      ],
+      "cta": "Testar AI SVG Converter grátis",
+      "dismiss": "Talvez depois"
+    }
   }
 }

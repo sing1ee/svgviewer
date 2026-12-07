@@ -503,5 +503,33 @@
     "ctaCollections": "瀏覽免費 SVG",
     "collectionsTitle": "免費 SVG 合輯",
     "featuresTitle": "一站式的 SVG 工具"
+  },
+  "promo": {
+    "topbar": {
+      "badge": "AI 推薦",
+      "text": "圖片一鍵轉可編輯 SVG？試試 AI SVG Converter — AI 智慧重構向量路徑，告別模糊鋸齒",
+      "cta": "免費體驗"
+    },
+    "modal": {
+      "badge": "精選 AI 工具推薦",
+      "title": "用 AI 將任意圖片轉為可編輯 SVG",
+      "subtitle": "想把 PNG、JPG 或 Logo 變成高畫質向量圖？不再只是粗糙描邊，AI 直接重構乾淨的向量路徑。",
+      "features": [
+        {
+          "title": "AI 智慧重構，不只是描邊",
+          "description": "精準還原圖形、色彩與分層結構，Logo、插畫、架構圖都能輸出乾淨可編輯的 SVG。"
+        },
+        {
+          "title": "免費極速轉換 · 無需訂閱",
+          "description": "支援本機免費快速向量化保護隱私；複雜圖片按需使用 AI 精修，無強制月費。"
+        },
+        {
+          "title": "無縫相容 Figma、Illustrator 與網頁",
+          "description": "輸出真正可無限縮放的規範向量路徑，一鍵複製程式碼或下載即可使用。"
+        }
+      ],
+      "cta": "免費體驗 AI SVG Converter",
+      "dismiss": "暫不需要，繼續瀏覽"
+    }
   }
 }

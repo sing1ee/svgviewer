@@ -503,5 +503,33 @@
     "ctaCollections": "무료 SVG 둘러보기",
     "collectionsTitle": "무료 SVG 컬렉션",
     "featuresTitle": "SVG에 필요한 모든 것"
+  },
+  "promo": {
+    "topbar": {
+      "badge": "AI 추천",
+      "text": "PNG/JPG를 AI로 편집 가능한 SVG로 변환 — 단순 트레이싱이 아닌 깔끔한 벡터 재구성",
+      "cta": "무료로 체험"
+    },
+    "modal": {
+      "badge": "추천 AI 도구",
+      "title": "모든 이미지를 AI로 편집 가능한 SVG로 변환",
+      "subtitle": "PNG, JPG 또는 로고를 선명한 SVG로 바꾸고 싶나요? 단순 픽셀 추적을 넘어 AI가 깔끔한 벡터 패스를 재구성합니다.",
+      "features": [
+        {
+          "title": "AI 벡터 재구성",
+          "description": "로고, 일러스트, 다이어그램의 도형과 색상, 레이어를 깔끔하고 편집 가능한 SVG로 복원합니다."
+        },
+        {
+          "title": "무료 빠른 변환 · 구독 없음",
+          "description": "기기에서 무료 로컬 벡터화를 바로 사용하고, 복잡한 이미지는 구독 없이 필요할 때만 AI를 이용하세요."
+        },
+        {
+          "title": "Figma, Illustrator 및 웹 완벽 호환",
+          "description": "무한 확대 가능한 실제 SVG 패스를 출력해 코드 복사나 다운로드로 바로 작업에 활용할 수 있습니다."
+        }
+      ],
+      "cta": "AI SVG Converter 무료로 시작하기",
+      "dismiss": "나중에 보기"
+    }
   }
 }

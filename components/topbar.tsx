@@ -1,106 +1,38 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { ArrowRight, Sparkles } from 'lucide-react';
+import { useTranslations } from 'next-intl';
 
-interface TopbarConfig {
-  bgColor?: string;
-  gradientStart?: string;
-  gradientEnd?: string;
-  textColor?: string;
-  text?: string;
-  link?: string;
-  buttonText?: string;
-  buttonBgColor?: string;
-  clickReportUrl?: string;
-}
-
-const TOPBAR_CONFIG_URL = 'https://img.veo3.directory/0000-topbar/config.json';
-
-// 只允许 http(s) 链接，防止注入 javascript: 等危险协议
-function isSafeUrl(url: string): boolean {
-  return /^https?:\/\//i.test(url);
-}
+const PROMO_URL = 'https://aisvgconverter.com/';
 
 export default function Topbar() {
-  const [config, setConfig] = useState<TopbarConfig | null>(null);
-
-  useEffect(() => {
-    const fetchConfig = async () => {
-      try {
-        const response = await fetch(TOPBAR_CONFIG_URL);
-        if (response.ok) {
-          const data: TopbarConfig = await response.json();
-          if (data.text) {
-            setConfig(data);
-          }
-        }
-      } catch (error) {
-        console.error('Failed to fetch topbar config:', error);
-      }
-    };
-
-    fetchConfig();
-  }, []);
-
-  const handleClick = () => {
-    // 只要有上报地址，就发请求（不阻塞，后台发送）
-    if (config?.clickReportUrl) {
-      fetch(config.clickReportUrl, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ source: window.location.origin }),
-        keepalive: true, // 关键
-      }).catch(() => {}); // 忽略错误，不影响用户跳转
-    }
-  };
-
-  if (!config) {
-    return null;
-  }
-
-  const backgroundStyle = config.gradientStart && config.gradientEnd
-    ? {
-        background: `linear-gradient(to right, ${config.gradientStart}, ${config.gradientEnd})`,
-      }
-    : {
-        backgroundColor: config.bgColor || '#6366f1',
-      };
-
-  const safeLink = config.link && isSafeUrl(config.link) ? config.link : null;
+  const t = useTranslations('promo.topbar');
 
   return (
-    <div
-      className="w-full py-2 px-4 text-center text-base font-bold"
-      style={{
-        ...backgroundStyle,
-        color: config.textColor || '#fff',
-      }}
-    >
-      <div className="container mx-auto flex items-center justify-center gap-3 flex-wrap">
-        {safeLink ? (
-          <a
-            href={safeLink}
-            onClick={handleClick}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center justify-center gap-3 flex-wrap hover:opacity-90 transition-opacity"
-          >
-            <span>{config.text}</span>
-            {config.buttonText && (
-              <span
-                className="inline-block px-4 py-1 rounded-md font-semibold"
-                style={{
-                  backgroundColor: config.buttonBgColor || '#0a23db',
-                  color: config.textColor || '#fff',
-                }}
-              >
-                {config.buttonText}
-              </span>
-            )}
-          </a>
-        ) : (
-          <span>{config.text}</span>
-        )}
+    <div className="relative w-full overflow-hidden bg-gradient-to-r from-indigo-600 via-violet-600 to-blue-600 text-white border-b border-white/15">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.18),transparent_65%)]"
+      />
+      <div className="container relative mx-auto px-4 py-2.5">
+        <a
+          href={PROMO_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group flex items-center justify-center gap-2.5 sm:gap-3 flex-wrap text-center"
+        >
+          <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-white ring-1 ring-inset ring-white/25 backdrop-blur-sm">
+            <Sparkles className="h-3 w-3 text-amber-300" />
+            {t('badge')}
+          </span>
+          <span className="text-xs sm:text-sm font-medium text-white/95 leading-snug">
+            {t('text')}
+          </span>
+          <span className="inline-flex items-center gap-1 rounded-full bg-white px-3 py-1 text-xs font-semibold text-indigo-700 shadow-sm transition-all duration-200 group-hover:bg-indigo-50 group-hover:shadow">
+            {t('cta')}
+            <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
+          </span>
+        </a>
       </div>
     </div>
   );

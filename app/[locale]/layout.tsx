@@ -3,6 +3,8 @@ import type { Metadata } from 'next';
 import { Inter, Poppins } from 'next/font/google';
 import { ThemeProvider } from '@/components/theme-provider';
 import { Toaster } from '@/components/ui/toaster';
+import Topbar from '@/components/topbar';
+import AiSvgPromoModal from '@/components/ai-svg-promo-modal';
 import Script from 'next/script';
 import { routing } from '@/i18n/routing';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
@@ -162,7 +164,9 @@ export default async function RootLayout(
       <body className={`${inter.variable} ${poppins.variable} font-sans safe-bottom`}>
         <NextIntlClientProvider messages={messages}>
           <ThemeProvider attribute="class" defaultTheme="light">
+            <Topbar />
             {children}
+            <AiSvgPromoModal />
             <Toaster />
           </ThemeProvider>
         </NextIntlClientProvider>

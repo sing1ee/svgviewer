@@ -503,5 +503,33 @@
     "ctaCollections": "Kostenlose SVGs entdecken",
     "collectionsTitle": "Kostenlose SVG-Sammlungen",
     "featuresTitle": "Alles, was Sie für SVG brauchen"
+  },
+  "promo": {
+    "topbar": {
+      "badge": "KI NEU",
+      "text": "PNG/JPG mit KI in saubere, bearbeitbare SVGs umwandeln — Echte Vektoren statt grobem Tracing.",
+      "cta": "Kostenlos testen"
+    },
+    "modal": {
+      "badge": "Empfohlenes KI-Tool",
+      "title": "Jedes Bild mit KI in bearbeitbares SVG umwandeln",
+      "subtitle": "PNG, JPG oder Logo vektorisieren? Die KI rekonstruiert saubere Formen, Farben und Ebenen statt nur Pixel nachzuzeichnen.",
+      "features": [
+        {
+          "title": "KI-Vektorrekonstruktion",
+          "description": "Erstellt saubere, bearbeitbare SVG-Pfade für Logos, Illustrationen und Diagramme."
+        },
+        {
+          "title": "Kostenloses Quick Trace · Ohne Abo",
+          "description": "Kostenlose lokale Vektorisierung auf deinem Gerät sowie KI-Modelle nach Bedarf ohne Monatsabo."
+        },
+        {
+          "title": "Bereit für Figma, Illustrator & Web",
+          "description": "Unendlich skalierbare Vektorpfade — Code direkt kopieren oder als SVG herunterladen."
+        }
+      ],
+      "cta": "AI SVG Converter kostenlos testen",
+      "dismiss": "Vielleicht später"
+    }
   }
 }

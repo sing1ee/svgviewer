@@ -4,7 +4,6 @@ import Footer from '@/components/footer';
 import Header from '@/components/header';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import FAQ from '@/components/faq';
-import Topbar from '@/components/topbar';
 import { Link } from '@/i18n/navigation';
 
 export default async function Home(props: {params: Promise<{locale: string}>}) {
@@ -32,7 +31,6 @@ export default async function Home(props: {params: Promise<{locale: string}>}) {
 
   return (
     <div className="min-h-screen flex flex-col bg-gradient-to-br from-background to-background/80">
-      <Topbar />
       <Header />
       <main className="flex-1 flex flex-col">
         {/* Hero：唯一保留渐变文字的区域，作为视觉锚点 */}

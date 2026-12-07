@@ -503,5 +503,33 @@
     "ctaCollections": "浏览免费 SVG",
     "collectionsTitle": "免费 SVG 合集",
     "featuresTitle": "一站式 SVG 工具"
+  },
+  "promo": {
+    "topbar": {
+      "badge": "AI 推荐",
+      "text": "图片一键转可编辑 SVG？试试 AI SVG Converter — AI 智能重构矢量路径，告别模糊锯齿",
+      "cta": "免费体验"
+    },
+    "modal": {
+      "badge": "精选 AI 工具推荐",
+      "title": "用 AI 将任意图片转为可编辑 SVG",
+      "subtitle": "想把 PNG、JPG 或 Logo 变成高清矢量图？不再只是粗糙描边，AI 直接重构干净的矢量路径。",
+      "features": [
+        {
+          "title": "AI 智能重构，不只是描边",
+          "description": "精准还原图形、色彩与分层结构，Logo、插画、架构图都能输出干净可编辑的 SVG。"
+        },
+        {
+          "title": "免费极速转换 · 无需订阅",
+          "description": "支持本地免费快速矢量化保护隐私；复杂图片按需调用 AI 精修，无强制月费。"
+        },
+        {
+          "title": "无缝适配 Figma、Illustrator 与网页",
+          "description": "输出真正可无限缩放的规范矢量路径，一键复制代码或下载即可投入使用。"
+        }
+      ],
+      "cta": "免费体验 AI SVG Converter",
+      "dismiss": "暂不需要，继续浏览"
+    }
   }
 }
