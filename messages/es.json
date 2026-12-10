@@ -531,5 +531,10 @@
       "cta": "Probar AI SVG Converter gratis",
       "dismiss": "Quizás más tarde"
     }
+  },
+  "indieProjects": {
+    "eyebrow": "Selección indie",
+    "title": "Más proyectos que nos encantan",
+    "subtitle": "Una selección cuidada de herramientas útiles y proyectos web creativos de desarrolladores independientes."
   }
 }

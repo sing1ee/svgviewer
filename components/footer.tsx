@@ -1,36 +1,10 @@
 import {Link} from "@/i18n/navigation";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
-import localLinks from '@/data/links.json';
 import { locales } from '@/i18n/locales';
-
-type LinkItem = {
-  name: string;
-  url: string;
-};
-
-// 只允许 http(s) 链接，防止远程配置被注入 javascript: 等危险协议
-function isSafeUrl(url: string): boolean {
-  return /^https?:\/\//i.test(url);
-}
 
 export default async function Footer() {
   const t = await getTranslations('footer');
-
-  let links: LinkItem[] = localLinks as LinkItem[];
-  try {
-    const response = await fetch('https://img.veo3.directory/0000-backlinks/links.json', {
-      next: { revalidate: 3600 }, // 缓存 1 小时，避免每个请求都打到远程
-    });
-    if (response.ok) {
-      const data = await response.json();
-      if (Array.isArray(data)) {
-        links = data as LinkItem[];
-      }
-    }
-  } catch {
-    // ignore errors, just don't render friendly links
-  }
 
   return (
     <footer className="border-t border-border/40 py-12 bg-card/50 backdrop-blur-md">
@@ -126,27 +100,6 @@ export default async function Footer() {
                   </li>
                 ))}
               </ul>
-            </div>
-          </div>
-          <div className="border-t border-border/40 pt-6">
-            <h3 className="font-semibold mb-4">
-              {t('friends')}
-            </h3>
-            <div className="flex flex-wrap gap-3 text-slate-400">
-              {links
-                .filter(link => isSafeUrl(link.url))
-                .map(link => (
-                <a
-                  key={link.url}
-                  href={link.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-sm text-foreground/70 hover:text-primary transition-all duration-300"
-                  title={link.name}
-                >
-                  {link.name}
-                </a>
-              ))}
             </div>
           </div>
         </div>

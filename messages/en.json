@@ -531,5 +531,10 @@
       "cta": "Try AI SVG Converter Free",
       "dismiss": "Maybe later"
     }
+  },
+  "indieProjects": {
+    "eyebrow": "Indie Picks",
+    "title": "More Projects We Love",
+    "subtitle": "A curated collection of handy tools and creative web projects from independent makers."
   }
 }

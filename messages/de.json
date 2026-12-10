@@ -531,5 +531,10 @@
       "cta": "AI SVG Converter kostenlos testen",
       "dismiss": "Vielleicht später"
     }
+  },
+  "indieProjects": {
+    "eyebrow": "Indie-Tipps",
+    "title": "Weitere Indie-Projekte",
+    "subtitle": "Eine kuratierte Sammlung praktischer Tools und kreativer Webprojekte unabhängiger Entwickler."
   }
 }

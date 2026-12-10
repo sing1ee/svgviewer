@@ -531,5 +531,10 @@
       "cta": "AI SVG Converter を無料で試す",
       "dismiss": "あとで"
     }
+  },
+  "indieProjects": {
+    "eyebrow": "インディーピックアップ",
+    "title": "おすすめのインディープロジェクト",
+    "subtitle": "個人開発者が手がけた便利なツールやクリエイティブなWebプロジェクトを集めました。"
   }
 }

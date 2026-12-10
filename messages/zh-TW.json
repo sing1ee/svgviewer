@@ -531,5 +531,10 @@
       "cta": "免費體驗 AI SVG Converter",
       "dismiss": "暫不需要，繼續瀏覽"
     }
+  },
+  "indieProjects": {
+    "eyebrow": "獨立精選",
+    "title": "更多獨立創意專案",
+    "subtitle": "來自獨立開發者的精選實用工具與創意網頁專案，值得順手探索。"
   }
 }

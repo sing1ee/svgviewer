@@ -531,5 +531,10 @@
       "cta": "AI SVG Converter 무료로 시작하기",
       "dismiss": "나중에 보기"
     }
+  },
+  "indieProjects": {
+    "eyebrow": "인디 픽",
+    "title": "추천 인디 프로젝트",
+    "subtitle": "독립 개발자들이 만든 유용한 도구와 창의적인 웹 프로젝트 모음입니다."
   }
 }

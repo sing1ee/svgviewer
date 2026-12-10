@@ -5,6 +5,7 @@ import Header from '@/components/header';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import FAQ from '@/components/faq';
 import { Link } from '@/i18n/navigation';
+import FriendsSection from '@/components/friends-section';
 
 export default async function Home(props: {params: Promise<{locale: string}>}) {
   const params = await props.params;
@@ -103,6 +104,9 @@ export default async function Home(props: {params: Promise<{locale: string}>}) {
         </section>
 
         <FAQ page="viewer" showFeatures={false} />
+
+        {/* Friends Links */}
+        <FriendsSection />
       </main>
       <Footer />
     </div>
